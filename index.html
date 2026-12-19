@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EscudoDNS · bloqueie conteúdo adulto e anúncios no Android</title>
+<meta name="description" content="App Android que filtra o DNS do celular para bloquear sites adultos e anúncios, força o SafeSearch e ajuda você a não desligar. Sem conta, sem coleta de dados.">
+<meta name="theme-color" content="#0b1f2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z' fill='%2334d399'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1f2a;--card:#11303e;--line:#1c4252;--txt:#eaf4f1;--mut:#a9c3c6;--acc:#34d399;--acc2:#0ea371}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:18px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+.hero{padding:40px 0 30px;display:grid;gap:28px}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.12;letter-spacing:-.02em}
+.hero p.lead{color:var(--mut);font-size:18px;margin-top:14px;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:14px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn-main{background:var(--acc);color:#05231a}.btn-main:hover{background:#4ee4ad}
+.btn-alt{background:transparent;color:var(--txt);border:1px solid var(--line)}.btn-alt:hover{border-color:var(--acc)}
+.small{font-size:13px;color:var(--mut)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin-bottom:16px;letter-spacing:-.01em}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{font-size:17px;margin:8px 0 6px}.card p{color:var(--mut);font-size:15px}
+.ic{width:38px;height:38px;border-radius:12px;background:#0d3a33;display:grid;place-items:center;color:var(--acc)}
+.ed{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.ed .card{display:flex;flex-direction:column;gap:10px}.ed ul{padding-left:18px;color:var(--mut);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#05231a;background:var(--acc);border-radius:99px;padding:3px 10px}
+ol.steps{padding-left:20px;display:grid;gap:8px;color:var(--mut)}ol.steps b{color:var(--txt)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin-top:8px}
+.note{background:#2a2410;border:1px solid #5c4b14;color:#f3e2a6;border-radius:14px;padding:12px 14px;font-size:14px}
+footer{padding:30px 0 40px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+.ver{font-size:13px;color:var(--mut);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z" fill="#34d399"/><path d="m8.5 12 2.4 2.4 4.6-4.8" stroke="#05231a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>EscudoDNS</div></header>
+
+<div class="hero">
+  <div>
+    <h1>Bloqueie conteúdo adulto e anúncios no seu Android.</h1>
+    <p class="lead">O EscudoDNS filtra os endereços que o celular acessa, em apps, jogos e navegadores. Força o SafeSearch, tem uma trava de 10 minutos para você não desligar por impulso e não coleta nenhum dado seu.</p>
+    <div class="cta">
+      <a class="btn btn-main" data-apk="completo" href="#baixar">⬇ Baixar o EscudoDNS</a>
+      <a class="btn btn-alt" href="#como-instalar">Como instalar</a>
+    </div>
+    <p class="ver" id="versao">Grátis · Android 8 ou mais novo · sem conta</p>
+  </div>
+</div>
+
+<section id="recursos">
+  <h2>O que ele faz</h2>
+  <div class="grid">
+    <div class="card"><div class="ic">🛡️</div><h3>Bloqueio de conteúdo adulto</h3><p>Listas com centenas de milhares de sites adultos, atualizadas, funcionando em apps e navegadores.</p></div>
+    <div class="card"><div class="ic">🔎</div><h3>SafeSearch e Modo Restrito</h3><p>Google, Bing e DuckDuckGo com filtro máximo e o YouTube no Modo Restrito.</p></div>
+    <div class="card"><div class="ic">⏳</div><h3>Trava de 10 minutos</h3><p>Para desligar ou afrouxar a proteção, é preciso esperar. Quase sempre a vontade passa.</p></div>
+    <div class="card"><div class="ic">🤝</div><h3>Pessoa de confiança</h3><p>Um SMS avisa alguém que você escolheu quando a proteção é desligada. Um toque abre o WhatsApp para pedir ajuda.</p></div>
+    <div class="card"><div class="ic">🚫</div><h3>Anúncios e rastreadores</h3><p>Bloqueia redes de anúncio em apps, jogos e sites.</p></div>
+    <div class="card"><div class="ic">📊</div><h3>Relatório da semana</h3><p>Só números, no seu celular. Se você usa o app Moisés, dá para enviar com um toque.</p></div>
+  </div>
+</section>
+
+<section id="baixar">
+  <h2>Escolha a edição</h2>
+  <div class="ed">
+    <div class="card">
+      <span class="tag">Recomendada</span>
+      <h3>EscudoDNS Completo</h3>
+      <ul>
+        <li>Tudo da edição básica</li>
+        <li>Aviso quando alguém pesquisa conteúdo adulto no Instagram, TikTok, Telegram e navegador</li>
+        <li>Aviso em conteúdo sugestivo no feed</li>
+        <li>Impede desinstalar ou desligar pelas configurações com a trava ligada</li>
+      </ul>
+      <a class="btn btn-main" data-apk="completo" href="#como-instalar">⬇ Baixar a Completa</a>
+      <p class="small">Usa o recurso de acessibilidade do Android, por isso o Play Protect avisa na instalação (veja abaixo).</p>
+    </div>
+    <div class="card">
+      <h3>EscudoDNS Básico</h3>
+      <ul>
+        <li>Bloqueio de conteúdo adulto e anúncios</li>
+        <li>SafeSearch e Modo Restrito</li>
+        <li>Trava de 10 minutos e pessoa de confiança</li>
+        <li>Instala sem aviso do Play Protect</li>
+      </ul>
+      <a class="btn btn-alt" data-apk="basico" href="#como-instalar">⬇ Baixar a Básica</a>
+    </div>
+  </div>
+  <p class="small" style="margin-top:12px">As duas são o mesmo app: uma substitui a outra, e as versões novas instalam por cima sem perder as configurações. O app avisa sozinho quando sai versão nova.</p>
+</section>
+
+<section id="como-instalar">
+  <h2>Como instalar</h2>
+  <ol class="steps">
+    <li><b>Toque em Baixar</b> e abra o arquivo quando o download terminar.</li>
+    <li>Se o Android pedir, <b>permita instalar apps desta fonte</b> (o navegador ou o gerenciador de arquivos).</li>
+    <li><b>Só na Completa:</b> se o Play Protect bloquear, abra a Play Store → sua foto → Play Protect → ⚙️, desligue "Verificar apps com o Play Protect", instale e ligue de novo.</li>
+    <li>Abra o EscudoDNS, toque no botão grande e <b>aceite a VPN</b>. Ela é local: só as consultas de endereço passam pelo app.</li>
+    <li>Para mais garantia, ligue a <b>trava de 10 minutos</b> e a <b>VPN sempre ativa</b> (o app mostra o passo a passo).</li>
+  </ol>
+</section>
+
+<section id="perguntas">
+  <h2>Perguntas</h2>
+  <details><summary>Ele deixa a internet lenta?</summary><p>Não. Só as consultas de endereço (DNS) passam pelo app. Vídeos, jogos e downloads seguem direto pela sua rede, na mesma velocidade.</p></details>
+  <details><summary>Ele bloqueia tudo?</summary><p>Não existe bloqueio perfeito. O EscudoDNS bloqueia pelos endereços dos sites, então não alcança anúncios que vêm do mesmo servidor do conteúdo, como os do YouTube, Instagram, TikTok e Facebook. Ele também pode ser desligado; a trava de 10 minutos e a pessoa de confiança existem para dificultar o impulso.</p></details>
+  <details><summary>O que vocês sabem sobre mim?</summary><p>Nada. O app não tem conta, servidor, anúncios nem rastreamento. Configurações, contadores e relatórios ficam só no seu celular. A internet é usada só para baixar as listas de bloqueio e para as consultas de DNS.</p></details>
+  <details><summary>Por que não está na Play Store?</summary><p>O Google não aceita na loja apps que bloqueiam anúncios de outros apps nem o uso de acessibilidade que a edição Completa faz. Uma versão própria para a loja está sendo preparada.</p></details>
+  <details><summary>Tem para iPhone ou computador?</summary><p>No iPhone, ainda não. No computador há uma extensão para Chrome, Edge e Brave.</p></details>
+</section>
+
+<footer>EscudoDNS · app de uso pessoal, gratuito. Sem conta, sem coleta de dados.</footer>
+</div>
+
+<script>
+// Links diretos para o APK da última versão (o download começa sem abrir página do GitHub).
+// Se a consulta falhar, os botões levam à seção "Como instalar" e o link de reserva abaixo.
+(function () {
+  var FALLBACK = "https://github.com/eudenilsonlima/escudodns-releases/releases/latest";
+  fetch("https://api.github.com/repos/eudenilsonlima/escudodns-releases/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (rel) {
+      var v = String(rel.tag_name || "").replace(/^v/, "");
+      var urls = {};
+      (rel.assets || []).forEach(function (a) {
+        if (a.name === "EscudoDNS-Completo-v" + v + ".apk") urls.completo = a.browser_download_url;
+        if (a.name === "EscudoDNS-v" + v + ".apk") urls.basico = a.browser_download_url;
+      });
+      document.querySelectorAll("[data-apk]").forEach(function (el) {
+        var u = urls[el.getAttribute("data-apk")];
+        if (u) { el.href = u; el.setAttribute("download", ""); }
+      });
+      if (v) document.getElementById("versao").textContent = "Versão " + v + " · grátis · Android 8 ou mais novo · sem conta";
+    })
+    .catch(function () {
+      document.querySelectorAll("[data-apk]").forEach(function (el) { el.href = FALLBACK; });
+    });
+})();
+</script>
+</body>
+</html>
